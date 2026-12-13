@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rtub</title>
+    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/icons/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <div class="align-items-center w-100 d-flex justify-content-between gap-xxl-4" id="navbarNav">
+            <a href="index.html" class="sidebar-brand">
+                <h2>R<span class="brand-accent">Tub</span></h2>
+            </a>
+
+            <div class="d-flex align-items-center" id="auth-buttons">
+                <a href="login.html" class="btn btn-outline-primary me-2">
+                    Войти
+                </a>
+                <a href="register.html" class="btn btn-primary">
+                    Регистрация
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center" id="user-menu" style="display: none !important;">
+                <div class="dropdown">
+                    <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-person-circle me-1"></i> User123
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="my_channel.html">
+                            <i class="bi bi-person me-2"></i> Мой канал
+                        </a></li>
+                        <li><a class="dropdown-item" href="create_video.html">
+                            <i class="bi bi-upload me-2"></i> Загрузить видео
+                        </a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <i class="bi bi-box-arrow-right me-2"></i> Выйти
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="video-page" class="page">
+    <div class="container py-4">
+        <div class="row">
+                <div class="video-player-container">
+                    <video class="video-player" poster="#" controls>
+                        <source src="#"
+                                type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="mb-4">
+                    <h2 class="fw-bold mb-2">Как создать SPA приложение на Vue 3</h2>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="text-muted">
+                            <span>15K просмотров • Опубликовано 2 дня назад</span>
+                        </div>
+                    </div>
+                    <p>В этом видео мы рассмотрим создание Single Page Application с использованием Vue 3, Vue
+                        Router и Composition API.</p>
+                </div>
+
+                <div class="d-flex align-items-center mb-4 pb-3">
+                    <div class="flex-grow-1">
+                        <h6 class="fw-bold mb-0">WebMasterPro</h6>
+                    </div>
+                    <a href="other_channel.html" class="btn btn-primary">Перейти на канал</a>
+                </div>
+            </div>
+    </div>
+</div>
+
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

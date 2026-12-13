@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rtub</title>
+    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/icons/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <div class="align-items-center w-100 d-flex justify-content-between gap-xxl-4" id="navbarNav">
+            <a href="index.html" class="sidebar-brand">
+                <h2>R<span class="brand-accent">Tub</span></h2>
+            </a>
+
+            <div class="d-flex align-items-center" id="auth-buttons">
+                <a href="login.html" class="btn btn-outline-primary me-2">
+                    Войти
+                </a>
+                <a href="register.html" class="btn btn-primary">
+                    Регистрация
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center" id="user-menu" style="display: none !important;">
+                <div class="dropdown">
+                    <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-person-circle me-1"></i> User123
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="my_channel.html">
+                            <i class="bi bi-person me-2"></i> Мой канал
+                        </a></li>
+                        <li><a class="dropdown-item" href="create_video.html">
+                            <i class="bi bi-upload me-2"></i> Загрузить видео
+                        </a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <i class="bi bi-box-arrow-right me-2"></i> Выйти
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="register-page" class="page">
+    <div class="auth-form">
+        <h2 class="fw-bold text-center mb-4">Регистрация</h2>
+
+        <form id="register-form">
+            <div class="mb-3">
+                <label class="form-label">Никнейм</label>
+                <input type="text" class="form-control" placeholder="Ваш уникальный никнейм">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Электронная почта</label>
+                <input type="email" class="form-control" placeholder="example@mail.com">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Пароль</label>
+                <input type="password" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Дата рождения</label>
+                <input type="date" class="form-control">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Аватарка (опционально)</label>
+                <input type="file" class="form-control" accept="image/*">
+            </div>
+
+            <div class="d-grid mb-3">
+                <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+            </div>
+
+            <div class="text-center">
+                <p class="mb-0">Уже есть аккаунт? <a href="login.html"
+                                                     class="text-primary">Войти</a></p>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

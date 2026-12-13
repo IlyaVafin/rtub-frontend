@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rtub</title>
+    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/icons/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <div class="align-items-center w-100 d-flex justify-content-between gap-xxl-4" id="navbarNav">
+            <a href="index.html" class="sidebar-brand">
+                <h2>R<span class="brand-accent">Tub</span></h2>
+            </a>
+
+            <div class="d-flex align-items-center" id="auth-buttons">
+                <a href="login.html" class="btn btn-outline-primary me-2">
+                    Войти
+                </a>
+                <a href="register.html" class="btn btn-primary">
+                    Регистрация
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center" id="user-menu" style="display: none !important;">
+                <div class="dropdown">
+                    <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-person-circle me-1"></i> User123
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="my_channel.html">
+                            <i class="bi bi-person me-2"></i> Мой канал
+                        </a></li>
+                        <li><a class="dropdown-item" href="create_video.html">
+                            <i class="bi bi-upload me-2"></i> Загрузить видео
+                        </a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <i class="bi bi-box-arrow-right me-2"></i> Выйти
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="my-channel-page" class="page">
+    <div class="container py-4">
+        <div class="channel-header">
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center text-md-start">
+                    <img src="#" class="channel-avatar mb-3 mb-md-0"
+                         alt="Мой аватар">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="fw-bold mb-2">User123</h2>
+                    <p class="text-muted mb-3">Ваш канал</p>
+
+                    <div class="channel-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">7</div>
+                            <div class="stat-label">Видео</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">45K</div>
+                            <div class="stat-label">Просмотров</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">₽250.50</div>
+                            <div class="stat-label">Баланс</div>
+                        </div>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="create_video.html" class="btn btn-primary me-2">
+                            <i class="bi bi-upload me-1"></i> Загрузить видео
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-8">
+                <h4 class="fw-bold mb-3">Мои видео</h4>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <div class="video-card">
+                            <a href="video.html">
+                                <img src="#" class="video-thumbnail"
+                                     alt="Превью видео">
+                            </a>
+                            <div class="video-info">
+                                <h6 class="video-title">Мое первое видео на платформе</h6>
+                                <div class="video-meta mb-3">
+                                    <span>1.2K просмотров • 2 недели назад</span>
+                                    <span>Статус • на модерации</span>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <a href="update_video.html" class="btn btn-outline-primary btn-sm"
+                                    >
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <button class="btn btn-outline-danger btn-sm">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <h4 class="fw-bold mb-3">Топ донатеров</h4>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">1 место - WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">2 место - WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">3 место - WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+
+                <h4 class="fw-bold mb-3">Все донаты</h4>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+
+                <div class="donator-card d-flex justify-content-between align-items-center">
+                    <div class="text-muted">WebFan88</div>
+                    <div class="donator-amount">₽50.00</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

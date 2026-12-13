@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rtub</title>
+    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/icons/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <div class="align-items-center w-100 d-flex justify-content-between gap-xxl-4" id="navbarNav">
+            <a href="index.html" class="sidebar-brand">
+                <h2>R<span class="brand-accent">Tub</span></h2>
+            </a>
+
+            <div class="d-flex align-items-center" id="auth-buttons">
+                <a href="login.html" class="btn btn-outline-primary me-2">
+                    Войти
+                </a>
+                <a href="register.html" class="btn btn-primary">
+                    Регистрация
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center" id="user-menu" style="display: none !important;">
+                <div class="dropdown">
+                    <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-person-circle me-1"></i> User123
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="my_channel.html">
+                            <i class="bi bi-person me-2"></i> Мой канал
+                        </a></li>
+                        <li><a class="dropdown-item" href="create_video.html">
+                            <i class="bi bi-upload me-2"></i> Загрузить видео
+                        </a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <i class="bi bi-box-arrow-right me-2"></i> Выйти
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="channel-page" class="page">
+    <div class="container py-4">
+        <div class="channel-header">
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center text-md-start">
+                    <img src="#" class="channel-avatar mb-3 mb-md-0"
+                         alt="Аватар канала">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="fw-bold mb-2">WebMasterPro</h2>
+                    <p class="text-muted mb-3">Канал о веб-разработке, фронтенд технологиях и создании современных
+                        приложений.</p>
+
+                    <div class="channel-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">48</div>
+                            <div class="stat-label">Видео</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">2.1M</div>
+                            <div class="stat-label">Просмотров</div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#donateModal">
+                        <i class="bi bi-heart me-1"></i> Задонатить
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="fw-bold mb-3">Видео канала</h4>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4">
+            <div class="col">
+                <div class="video-card">
+                    <a href="video.html">
+                        <img src="#" class="video-thumbnail"
+                             alt="Превью видео">
+                    </a>
+                    <div class="video-info">
+                        <h6 class="video-title">Vue Router полное руководство</h6>
+                        <div class="video-meta">
+                            <span>12K просмотров • 3 недели назад</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav aria-label="Навигация по страницам" class="d-flex justify-content-center">
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" aria-label="Предыдущая">
+                        <i class="bi bi-chevron-left"></i>
+                    </a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Следующая">
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<!-- Модальное окно для донатов -->
+<div class="modal fade" id="donateModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold">Поддержать канал</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p class="mb-3">Введите сумму для канала <strong>WebMasterPro</strong></p>
+
+                <form id="donate-form">
+                    <div class="mb-3">
+                        <label class="form-label">Сумма (RUB)</label>
+                        <input type="number" class="form-control" min="1" max="1000" step="0.01" placeholder="10.00"
+                               required>
+                    </div>
+
+                    <div id="payment-link" class="alert alert-light d-none">
+                        <h6 class="fw-bold">Ссылка для оплаты:</h6>
+                        <a href="#" class="text-break">https://payment.example.com/pay/abc123xyz</a>
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Отправить</button>
+                    </div>
+
+                    <div style="display: none !important;">
+                        Ссылка на оплату: <a href="" target="_blank">link</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

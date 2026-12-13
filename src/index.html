@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rtub</title>
+    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/icons/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <div class="align-items-center w-100 d-flex justify-content-between gap-xxl-4" id="navbarNav">
+            <a href="index.html" class="sidebar-brand">
+                <h2>R<span class="brand-accent">Tub</span></h2>
+            </a>
+
+            <div class="d-flex align-items-center" id="auth-buttons">
+                <a href="login.html" class="btn btn-outline-primary me-2">
+                    Войти
+                </a>
+                <a href="register.html" class="btn btn-primary">
+                    Регистрация
+                </a>
+            </div>
+
+            <div class="d-flex align-items-center" id="user-menu" style="display: none !important;">
+                <div class="dropdown">
+                    <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-person-circle me-1"></i> User123
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="my_channel.html">
+                            <i class="bi bi-person me-2"></i> Мой канал
+                        </a></li>
+                        <li><a class="dropdown-item" href="create_video.html">
+                            <i class="bi bi-upload me-2"></i> Загрузить видео
+                        </a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item text-danger" href="#">
+                            <i class="bi bi-box-arrow-right me-2"></i> Выйти
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div id="explore-page" class="page">
+    <div class="container py-4">
+        <!-- Панель поиска и фильтров -->
+        <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body p-4 d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-2">
+                    <label class="form-label fw-medium">Поиск</label>
+                    <input type="text" class="form-control search-input mw-40" placeholder="Minecraft гайд">
+                </div>
+
+                <div class="d-flex flex-column gap-2">
+                    <label class="form-label fw-medium">Фильтр по просмотрам</label>
+                    <div class="d-flex gap-3">
+                        <div class="flex-grow-1">
+                            <input type="number" class="form-control" placeholder="От" min="0" id="min-views">
+                        </div>
+                        <div class="flex-grow-1">
+                            <input type="number" class="form-control" placeholder="До" min="0" id="max-views">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex flex-column gap-2">
+                    <span class="fw-medium">Сортировка:</span>
+                    <select class="form-select">
+                        <option selected>По умолчанию (новые сначала)</option>
+                        <option value="views_asc">По кол-ву просмотров (по возрастанию)</option>
+                        <option value="views_desc">По кол-ву просмотров (по убыванию)</option>
+                        <option value="date_asc">По дате (старые сначала)</option>
+                        <option value="date_desc">По дате (новые сначала)</option>
+                    </select>
+                </div>
+
+                <button class="mx-auto btn btn-primary" type="button">
+                    <i class="bi bi-funnel me-2"></i>Применить
+                </button>
+            </div>
+        </div>
+
+        <!-- Список видео -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4 mb-5">
+            <!-- Видео 1 -->
+            <div class="col">
+                <div class="video-card h-100">
+                    <div class="position-relative">
+                        <a href="video.html">
+                            <img src="#" class="video-thumbnail"
+                                 alt="Превью видео">
+                        </a>
+                    </div>
+                    <div class="video-info">
+                        <div class="d-flex">
+                            <div class="flex-grow-1">
+                                <h6 class="video-title mb-1">JavaScript продвинутые концепции</h6>
+                                <a href="other_channel.html" class="video-author">CodeMaster</a>
+                                <div class="video-meta">
+                                    <span>35K просмотров • 1 месяц назад</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav aria-label="Навигация по страницам" class="d-flex justify-content-center">
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" aria-label="Предыдущая">
+                        <i class="bi bi-chevron-left"></i>
+                    </a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Следующая">
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+<script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
